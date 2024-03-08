@@ -19,4 +19,4 @@
 - Security Measures:
   - The registration process should be secured with encryption (e.g., HTTPS) to protect personal information during transmission.
 
-/prototype-image/user-registration-page.PNG
+![user-registration-page](https://github.com/Bello-Ibrahm/mail-corvid/assets/123227903/53f8c815-98b6-4241-8d13-13781355eff4)
